@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:8000/auth/jwt/logout
+description: ""
+url: http://localhost:8000/auth/jwt/logout
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: formdata
+  content: []
+auth:
+  type: bearer
+  credentials:
+    token: rh3Et1I_OCo8yyS9obp0HWcRByVFwHEZ6FgqGJN6PPU
+order: 2051

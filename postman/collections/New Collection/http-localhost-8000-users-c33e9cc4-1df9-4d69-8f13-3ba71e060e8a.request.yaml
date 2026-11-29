@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8000/users/c33e9cc4-1df9-4d69-8f13-3ba71e060e8a
+description: ""
+url: http://localhost:8000/users/a90d78eb-36fc-4b59-ad46-be5008cbbc65
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: Rb7ntJGpqRnuQMxdPxKfRKoIOfDqhgV8wnriEYn8_Wo
+order: 5000

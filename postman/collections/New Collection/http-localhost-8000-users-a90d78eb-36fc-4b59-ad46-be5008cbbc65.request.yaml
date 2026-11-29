@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://localhost:8000/users/a90d78eb-36fc-4b59-ad46-be5008cbbc65
+description: ""
+url: http://localhost:8000/users/a90d78eb-36fc-4b59-ad46-be5008cbbc65
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "is_superuser": true 
+    }
+auth:
+  type: bearer
+  credentials:
+    token: Rb7ntJGpqRnuQMxdPxKfRKoIOfDqhgV8wnriEYn8_Wo
+order: 6000

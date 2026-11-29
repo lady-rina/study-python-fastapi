@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:8000/auth/register
+description: ""
+url: http://localhost:8000/auth/register
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "email":"andre@gmail.com",
+        "password":"andre"
+    }
+order: 1000

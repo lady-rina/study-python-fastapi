@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8000/auth/jwt/login
+description: ""
+url: http://localhost:8000/auth/jwt/login
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: username
+      value: kate@gmail.com
+      description: ""
+      disabled: false
+    - type: text
+      key: password
+      value: kate
+      description: ""
+      disabled: false
+order: 2000

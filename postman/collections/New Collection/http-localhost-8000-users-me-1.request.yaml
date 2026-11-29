@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://localhost:8000/users/me
+description: ""
+url: http://localhost:8000/users/me
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "password":"lancelot"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: Rb7ntJGpqRnuQMxdPxKfRKoIOfDqhgV8wnriEYn8_Wo
+order: 4000

@@ -1,0 +1,24 @@
+$kind: http-request
+name: http://localhost:8000/files/upload/
+description: ""
+url: http://localhost:8000/files/upload/
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src:
+        - /Users/rina/Desktop/Workspace/Study_python/OIP2.jpg
+      description: ""
+      disabled: false
+    - type: text
+      key: resize
+      value: 500x500
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: BYcfo2cj10dVQKoS0GoI-j2fstkeKkX44qfr7eBKp9g
+order: 10000

@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8000/files/download/OIP.jpg
+description: ""
+url: http://localhost:8000/files/download/OIP.jpg
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: COhQqqO5eANs0SgGVlQslEAlalRt65J1WSNwXFvzGUI
+order: 11000
