@@ -4,4 +4,7 @@ uvicorn[standard]
 asyncpg 
 Pillow 
 python-dotenv
-
+pytest
+pytest-asyncio
+pydantic_settings
+httpx

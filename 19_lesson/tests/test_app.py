@@ -15,10 +15,24 @@ async def test_user_registration_success(async_client, get_user_by_field):
     }
     response = await async_client.post("/auth/register", json=payload)
     assert response.status_code == status.HTTP_201_CREATED, f"Registration failed: {response.text}"
-    
     user = await get_user_by_field("email", payload["email"])
     assert user, "User not found"
 
+async def test_user_registration_wrong_email(async_client):
+    payload = {
+        "email": "test",
+        "password": "password123",
+    }
+    response = await async_client.post("/auth/register", json=payload)
+    assert response.status_code == status.HTTP_422_UNPROCESSABLE_ENTITY, f"Registration failed: {response.text}"
+    
+async def test_user_registration_wrong_password(async_client):
+    payload = {
+        "email": "test@example.com",
+        "password": "p",
+    }
+    response = await async_client.post("/auth/register", json=payload)
+    assert response.status_code == status.HTTP_400_BAD_REQUEST, f"Registration failed: {response.text}"
 
 async def test_user_registration_wrong_email(async_client):
     payload = {
