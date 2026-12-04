@@ -8,3 +8,4 @@ pytest
 pytest-asyncio
 pydantic_settings
 httpx
+opentelemetry-api>=1.44.0,<1.46.0
